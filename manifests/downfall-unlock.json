@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "downfall-unlock",
+  "name": "Unlock Downfall Matchmaking",
+  "version": "1.0.0",
+  "author": "J0KER",
+  "description": "Unlocks Downfall Solo and Matchmaking for new Plus/Redux",
+  "changelog": "Unlocks Downfall Solo and Matchmaking for new Plus/Redux",
+  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/downfall-unlock-v1.0.0/downfall-unlock.zip",
+  "sha256": "2f8b62c4005c7f44cd4930d061103405c01b3d58584afbc2a682872e6d1b2929",
+  "size": 445189,
+  "requires": [],
+  "incompatible_with": []
+}
