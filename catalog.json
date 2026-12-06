@@ -21,6 +21,9 @@
     },
     {
       "manifest_url": "https://raw.githubusercontent.com/d13J0KER/absolver-mods/main/manifests/muay-thai.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/d13J0KER/absolver-mods/main/manifests/downfall-unlock.json"
     }
   ]
 }
