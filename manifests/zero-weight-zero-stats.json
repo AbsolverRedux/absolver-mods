@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "zero-weight-zero-stats",
   "name": "Zero Weight Zero Stats Cosmetics",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": "J0KER + CHRL1E",
   "description": "Zeros out weight and stats for all gear. Compatibile with All Cosmetics Mod",
-  "changelog": "Minor update for REDUX Compatibility. Sets Speed to 24 Normal",
-  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/zero-weight-zero-stats-v1.1.1/zero-weight-zero-stats.zip",
-  "sha256": "9a66ea8093d48de1cbe5fdaeda2f61e820284f1106a8e8d3f65fb0bb36065a27",
-  "size": 338350,
+  "changelog": "Minor update for REDUX Compatibility. Sets Speed to 24 Normal; hotfixes a few items",
+  "download_url": "https://github.com/d13J0KER/absolver-mods/releases/download/zero-weight-zero-stats-v1.1.2/zero-weight-zero-stats.zip",
+  "sha256": "a3a7559bdff7cd7ae8eda79ca7c962cceec1e76f9c40fc1a9206d8103e02d8ed",
+  "size": 338355,
   "requires": [],
   "incompatible_with": []
 }
