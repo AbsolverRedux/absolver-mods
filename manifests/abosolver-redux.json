@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "id": "abosolver-redux",
+  "name": "Absolver Redux",
+  "version": "3.0.1",
+  "author": "CHRL1E",
+  "description": "Absolver Redux base mod",
+  "changelog": "",
+  "download_url": "https://github.com/AbsolverRedux/absolver-mods/releases/download/abosolver-redux-v3.0.1/abosolver-redux.zip",
+  "sha256": "6a73538e7a3ec846846f791bbb1d8e19165b3c41b5f0f7afe8a547eb55f99f41",
+  "size": 39754538,
+  "requires": [],
+  "incompatible_with": [
+    "Absolver Plus"
+  ]
+}
