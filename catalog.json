@@ -3,6 +3,9 @@
   "mods": [
     {
       "manifest_url": "https://raw.githubusercontent.com/AbsolverRedux/absolver-mods/main/manifests/Abosolver-Redux.json"
+    },
+    {
+      "manifest_url": "https://raw.githubusercontent.com/AbsolverRedux/absolver-mods/main/manifests/abosolver-redux.json"
     }
   ]
 }
