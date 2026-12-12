@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "abosolver-redux",
   "name": "Absolver Redux",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "author": "CHRL1E",
   "description": "Absolver Redux base mod",
-  "changelog": "🔹 Light Heal: 0.45 conversion\n🔹 Push Kick startup +0.5 frame\n🔹 Wheel Kick startup +0.5 frame\n🔹 Fencing Punch -10 max dmg\n🔹 Implemented Better net driver modifications\n🔹 Amended GameNetworkManager Internet Client Rates/Speed as well\n🔹 Added a match timer (now when you complain it takes too long you can see the timer)\n🔹 Spin Back Kick on hit/guard fix (need testing, i low balled it)\n🔹 Palm Strike range fix",
-  "download_url": "https://github.com/AbsolverRedux/absolver-mods/releases/download/abosolver-redux-v3.1.0/abosolver-redux.zip",
-  "sha256": "ff33b909050fc0c1ce5c0459a6d2956112250b94b99092e0048a23c0bd6120d2",
-  "size": 39773595,
+  "changelog": "🔹 June bot has all the new moves\n🔹 Spin Back Kick final fix",
+  "download_url": "https://github.com/AbsolverRedux/absolver-mods/releases/download/abosolver-redux-v3.2.0/abosolver-redux.zip",
+  "sha256": "18a373b1b24ec9a01ab0393694486cfa4fae7c969a2011058fa0a8781b87e99a",
+  "size": 39774404,
   "requires": [],
   "incompatible_with": [
     "Absolver Plus"
