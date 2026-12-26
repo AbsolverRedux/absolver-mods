@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "abosolver-redux",
   "name": "Absolver Redux",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "author": "CHRL1E",
   "description": "Absolver Redux base mod",
-  "changelog": "🔹 June bot has all the new moves\n🔹 Spin Back Kick final fix",
-  "download_url": "https://github.com/AbsolverRedux/absolver-mods/releases/download/abosolver-redux-v3.2.0/abosolver-redux.zip",
-  "sha256": "18a373b1b24ec9a01ab0393694486cfa4fae7c969a2011058fa0a8781b87e99a",
-  "size": 39774404,
+  "changelog": "Combat & Balance\n\n- Leg Breaker: stun reduced by 1 frame.\n- Low Spin Heel: cancel 1 frame earlier.\n- Pushed Back Kick: reduced knockback, cancel 1 frame earlier.\n- Palm Strike: stun increased by 1 frame.\n- Spin Back Kick: now consumes stamina.\n- Faejin back stance Backstep: 2 frames longer recovery.\n- Pushed Back Kick: breaker/lava effect now appears 3 frames before the cancel window.\n\nDeck Editor / Move Info\n\n- Added new move info rows: Feint on frame, Actions available at, Special override at, and Attack origin.\n- Attack origin shows Left / Middle / Right from your point of view, in both main and compare views.\n- Attack origin now updates correctly for moves inside a combo string and for the alternate attack slot.\n- \"Actions available at\" frame timings are now accurate for all moves.\n- Crushing Palm: startup now displays as 15 frames.",
+  "download_url": "https://github.com/AbsolverRedux/absolver-mods/releases/download/abosolver-redux-v3.3.0/abosolver-redux.zip",
+  "sha256": "2dfa8a61f10a6f7ab9ace0fe442bbce5af7dea08ed7f2f6ffac97b461b3f0fec",
+  "size": 39857756,
   "requires": [],
   "incompatible_with": [
     "Absolver Plus"
