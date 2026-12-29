@@ -2,13 +2,13 @@
   "schema": 1,
   "id": "abosolver-redux",
   "name": "Absolver Redux",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "author": "CHRL1E",
   "description": "Absolver Redux base mod",
-  "changelog": "Absolver Redux V3.4\n\n- More Deck Slots — 20 combat decks per weapon type, up from 3. Use the ‹ › arrows to slide through them 3 at a time; the school deck stays on the right. Hover a deck to see its moves. Copy/paste decks with C/V (X/Y on controller).\n- More Equipment Presets — 7 presets instead of 3.\n- Includes everything from V3.3 r7. Your existing decks and presets carry over automatically.",
-  "download_url": "https://github.com/AbsolverRedux/absolver-mods/releases/download/abosolver-redux-v3.4.0/abosolver-redux.zip",
-  "sha256": "a38051caefce1068a6ae287df8781136a235be63b0c5381def319de337783e4c",
-  "size": 40122384,
+  "changelog": "Berserk animation rework, power up emote, and a secret third thing.",
+  "download_url": "https://github.com/AbsolverRedux/absolver-mods/releases/download/abosolver-redux-v3.5.0/abosolver-redux.zip",
+  "sha256": "f932b51788b971ccd9025e64c37087ad2565696cfc56c1a4130320607e296bdf",
+  "size": 45155851,
   "requires": [],
   "incompatible_with": [
     "Absolver Plus"
